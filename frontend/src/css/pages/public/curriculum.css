@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+
+.curriculum-wrap {
+    font-family: 'Noto Sans KR', sans-serif;
+    padding-bottom: 40px;
+}
+
+/* ===== 신규 및 인기과정 ===== */
+.curriculum-featured {
+    padding: 24px 20px 0;
+}
+.curriculum-featured-title {
+    font-size: 1.125rem;
+    font-weight: 900;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e8e8e8;
+}
+.curriculum-featured-card {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #f0f0f0;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.curriculum-featured-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.curriculum-featured-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+.curriculum-featured-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.curriculum-featured-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #e0e8f8;
+}
+.curriculum-featured-body {
+    padding: 16px;
+}
+.curriculum-featured-name {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+.curriculum-featured-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+.curriculum-tag {
+    font-size: 0.6875rem;
+    background: #f0f4ff;
+    color: #1560bd;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+.curriculum-featured-btn {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: none;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    text-align: center;
+    transition: background 0.15s;
+}
+.curriculum-featured-btn:hover { background: #f5f5f5; }
+
+/* 슬라이드 닷 */
+.curriculum-featured-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+.curriculum-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ddd;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.curriculum-dot.active {
+    background: #1560bd;
+    width: 18px;
+    border-radius: 4px;
+}
+
+/* ===== 검색바 ===== */
+.curriculum-search-wrap {
+    padding: 20px 20px 0;
+}
+.curriculum-search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 24px;
+    padding: 10px 16px;
+    background: #fff;
+}
+.curriculum-search-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 0.9375rem;
+    font-family: 'Noto Sans KR', sans-serif;
+    color: #333;
+}
+.curriculum-search-form input::placeholder { color: #aaa; }
+
+/* ===== 카테고리 탭 ===== */
+.curriculum-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 16px 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.curriculum-tabs::-webkit-scrollbar { display: none; }
+.curriculum-tab {
+    flex-shrink: 0;
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    font-size: 0.875rem;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    transition: all 0.15s;
+}
+.curriculum-tab.active {
+    background: #1560bd;
+    color: #fff;
+    border-color: #1560bd;
+    font-weight: 600;
+}
+
+/* ===== 상품 그리드 ===== */
+.curriculum-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 0 20px;
+}
+.curriculum-card {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+}
+.curriculum-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.curriculum-card-img {
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+.curriculum-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.curriculum-card-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #e0e8f8;
+}
+.curriculum-card-body {
+    padding: 10px 12px;
+}
+.curriculum-card-name {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+.curriculum-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+.curriculum-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #aaa;
+    font-size: 0.875rem;
+    padding: 40px 0;
+}

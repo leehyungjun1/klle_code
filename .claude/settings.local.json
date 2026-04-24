@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p D:/myjob/klle_project/frontend/src/js/layouts/public)",
+      "Bash(mkdir -p D:/myjob/klle_project/frontend/src/css/layouts/public)",
+      "Bash(php spark *)",
+      "Bash(pkill -f \"spark serve\")",
+      "Bash(curl -s http://localhost:8080)",
+      "Bash(php -r ' *)"
+    ]
+  }
+}

@@ -1,0 +1,508 @@
+/* ===== 슬라이더 ===== */
+.home-slider-wrap {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* ===== CTA 바 ===== */
+.home-cta-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    background: #fff;
+}
+.home-cta-bar-naver {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #03C75A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    white-space: nowrap;
+}
+.home-cta-bar-kakao {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #FEE500;
+    color: #3A1D1D;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    white-space: nowrap;
+}
+.home-cta-bar-icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    font-weight: 700;
+}
+.home-cta-bar-icon-kakao {
+    background: rgba(0,0,0,0.08);
+}
+.home-cta-bar-tel {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+/* ===== 통계 바 ===== */
+.home-stats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1560bd;
+    padding: 20px 24px;
+    gap: 0;
+}
+
+.home-stat-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.home-stat-divider {
+    width: 1px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.home-stat-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.75);
+    font-weight: 400;
+    letter-spacing: 0.3px;
+}
+
+.home-stat-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.5px;
+}
+
+/* ===== 공고 슬라이드 ===== */
+.home-notice-wrap {
+    height: 40px;
+    overflow: hidden;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+.home-notice-badge {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    /* background, color 제거 */
+}
+.home-notice-slider {
+    flex: 1;
+    height: 40px;
+    overflow: hidden;
+    position: relative;
+}
+.home-notice-track {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    width: 100%;
+}
+.home-notice-track.animate {
+    animation: noticeSlideUp 0.4s ease forwards;
+}
+.home-notice-item {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.8125rem;
+    color: #333;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.home-notice-item:hover { color: #1560bd; }
+
+@keyframes noticeSlideUp {
+    0%   { transform: translateY(0); }
+    100% { transform: translateY(-40px); }
+}
+
+/* ===== 후기 무한 스크롤 바 ===== */
+.home-review-wrap {
+    overflow: hidden;
+    border-bottom: 1px solid #e8e8e8;
+    background: #fff;
+    padding: 10px 0;
+}
+
+.home-review-track {
+    display: flex;
+    gap: 24px;
+    width: max-content;
+    animation: reviewScroll 30s linear infinite;
+}
+
+.home-review-wrap:hover .home-review-track {
+    animation-play-state: paused;
+}
+
+@keyframes reviewScroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.home-review-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.home-review-badge {
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+.home-review-text {
+    font-size: 12px;
+    color: #555;
+}
+
+.home-review-sep {
+    font-size: 11px;
+    color: #ccc;
+}
+
+/* ===== 후기 카드 섹션 ===== */
+.home-review-section {
+    padding: 48px 0 40px;
+    overflow: hidden;
+}
+.home-review-header {
+    text-align: center;
+    margin-bottom: 32px;
+    padding: 0 24px;
+}
+.home-review-title {
+    font-size: 1.625rem;
+    font-weight: 900;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+}
+.home-review-subtitle {
+    font-size: 1.125rem;
+    color: #888;
+}
+
+/* 3D 캐러셀 */
+.home-review-carousel {
+    position: relative;
+    height: 380px;
+    perspective: 1000px;
+}
+.home-review-carousel-track {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+.home-review-card {
+    position: absolute;
+    width: 72%;
+    left: 50%;
+    top: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.home-review-card.center {
+    transform: translateX(-50%) scale(1) translateZ(0px);
+    z-index: 3;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
+.home-review-card.left {
+    transform: translateX(-85%) scale(0.85) translateZ(-80px);
+    z-index: 2;
+    opacity: 0.7;
+}
+.home-review-card.right {
+    transform: translateX(-15%) scale(0.85) translateZ(-80px);
+    z-index: 2;
+    opacity: 0.7;
+}
+.home-review-card.hidden {
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+.home-review-card-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+.home-review-card-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.home-review-card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    color: #fff;
+}
+.home-review-card-body {
+    padding: 14px 16px;
+}
+.home-review-card-rating {
+    font-size: 0.75rem;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.home-review-card-rating span {
+    color: #888;
+    font-size: 0.75rem;
+}
+.home-review-card-writer {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+}
+.home-review-card-content {
+    font-size: 0.75rem;
+    color: #666;
+    line-height: 1.7;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.home-review-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+.home-review-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ddd;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.home-review-dot.active {
+    background: #1560bd;
+    width: 20px;
+    border-radius: 4px;
+}
+
+/* ===== 우수 담당자 ===== */
+.home-teacher-section {
+    padding: 40px 24px 32px;
+    border-top: 1px solid #f0f0f0;
+}
+.home-teacher-header {
+    margin-bottom: 20px;
+}
+.home-teacher-title {
+    font-size: 1.625rem;
+    font-weight: 900;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+.home-teacher-subtitle {
+    font-size: 1.125rem;
+    color: #888;
+}
+.home-teacher-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.home-teacher-img {
+    width: 270px;
+    height: 310px;
+    border-radius: 16px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #f0f0f0;
+}
+.home-teacher-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.home-teacher-info {
+    flex: 1;
+    padding-top: 8px;
+    display: flex;
+    flex-direction: column;
+    min-height: 310px;
+}
+
+.home-teacher-name {
+    font-size: 1.4375rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+.home-teacher-introduce {
+    font-size: 1.3125rem;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+.home-teacher-btns {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+.home-teacher-btn-outline {
+    padding: 6px 16px;
+    border: 1px solid #1560bd;
+    color: #1560bd;
+    border-radius: 4px;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    background: none;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.home-teacher-btn-solid {
+    padding: 6px 16px;
+    background: #1560bd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* ===== 인기 교육과정 ===== */
+.home-product-section {
+    padding: 40px 24px 32px;
+    border-top: 1px solid #f0f0f0;
+}
+.home-product-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.home-product-title {
+    font-size: 1.625rem;
+    font-weight: 900;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+.home-product-subtitle {
+    font-size: 1.125rem;
+    color: #888;
+}
+.home-product-more {
+    font-size: 0.75rem;
+    color: #1560bd;
+    cursor: pointer;
+}
+.home-product-card {
+    border: 1px solid #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.home-product-img {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+.home-product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.home-product-body {
+    padding: 14px 16px;
+}
+.home-product-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.home-product-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+.home-product-tag {
+    font-size: 0.6875rem;
+    background: #f0f4ff;
+    color: #1560bd;
+    padding: 2px 8px;
+    border-radius: 20px;
+}
+.home-product-btn {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    background: none;
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    text-align: center;
+}
+.home-product-btn:hover {
+    background: #f5f5f5;
+}

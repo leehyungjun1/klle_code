@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+
+.review-page-wrap {
+    font-family: 'Noto Sans KR', sans-serif;
+    padding-bottom: 48px;
+}
+
+/* ===== 상단 공지 슬라이드 ===== */
+.review-notice-section {
+    padding: 28px 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+.review-notice-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+}
+.review-notice-highlight {
+    color: #183A9E;
+    text-decoration: underline;
+}
+.review-notice-card {
+    display: flex;
+    gap: 16px;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 16px;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.review-notice-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.review-notice-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.review-notice-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 10px;
+    border-radius: 4px;
+    width: fit-content;
+}
+.review-notice-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8125rem;
+}
+.review-notice-writer {
+    font-weight: 700;
+    color: #1a1a2e;
+}
+.review-notice-admin {
+    color: #888;
+}
+.review-notice-rating {
+    font-size: 0.875rem;
+    color: #e53e3e;
+}
+.review-notice-content {
+    font-size: 0.8125rem;
+    color: #555;
+    line-height: 1.7;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.review-notice-date {
+    font-size: 0.75rem;
+    color: #aaa;
+    margin-top: auto;
+}
+.review-notice-right {
+    width: 120px;
+    height: 140px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.review-notice-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.review-notice-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+}
+.review-notice-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ddd;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.review-notice-dot.active {
+    background: #183A9E;
+    width: 18px;
+    border-radius: 4px;
+}
+
+/* ===== KLLE REVIEW ===== */
+.review-list-section {
+    padding: 28px 20px 0;
+}
+.review-list-title {
+    font-size: 1.75rem;
+    font-weight: 900;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+    font-family: 'Rozha One', serif;
+}
+.review-list-sub {
+    font-size: 0.875rem;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+/* 필터 */
+.review-filter-wrap {
+    margin-bottom: 16px;
+}
+.review-filter-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+.review-select {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 0.8125rem;
+    color: #333;
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #fff;
+    cursor: pointer;
+}
+.review-search-form {
+    flex: 1;
+    display: flex;
+    gap: 6px;
+    min-width: 160px;
+}
+.review-search-form input {
+    flex: 1;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 7px 12px;
+    font-size: 0.8125rem;
+    font-family: 'Noto Sans KR', sans-serif;
+    outline: none;
+}
+.review-search-form button {
+    padding: 7px 14px;
+    background: #183A9E;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    white-space: nowrap;
+}
+
+/* 카테고리 태그 */
+.review-cat-tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.review-cat-tag {
+    padding: 4px 14px;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    font-size: 0.8125rem;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    transition: all 0.15s;
+}
+.review-cat-tag.active {
+    background: #183A9E;
+    color: #fff;
+    border-color: #183A9E;
+}
+
+/* 후기 목록 */
+.review-list {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.review-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+}
+.review-item:hover { background: #fafafa; }
+.review-item-img {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #f0f0f0;
+}
+.review-item-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.review-item-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #e0e8f8;
+}
+.review-item-info {
+    flex: 1;
+}
+.review-item-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+.review-item-meta {
+    font-size: 0.8125rem;
+    color: #888;
+}
+.review-item-date {
+    font-size: 0.75rem;
+    color: #aaa;
+    flex-shrink: 0;
+}
+.review-empty {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.875rem;
+    padding: 40px 0;
+}
+
+/* 더보기 버튼 */
+.review-more-btn {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    border-radius: 8px;
+    font-size: 0.9375rem;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+    transition: background 0.15s;
+}
+.review-more-btn:hover { background: #f5f5f5; }
+.review-more-btn:disabled { opacity: 0.5; }

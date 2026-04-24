@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Rozha+One&display=swap');
+
+.planner-wrap {
+    font-family: 'Noto Sans KR', sans-serif;
+    padding-bottom: 40px;
+}
+
+/* ===== 상단 슬라이드 배경색 ===== */
+.planner-featured {
+    background: #F1FBFF;
+    padding: 32px 24px 24px;
+    text-align: center;
+}
+.planner-featured-label {
+    font-size: 5rem;
+    font-weight: 400;
+    color: #183A9E;
+    font-style: normal;
+    font-family: 'Rozha One', serif;
+    margin-bottom: 4px;
+    line-height: 1;
+}
+.planner-featured-sub {
+    font-size: 1.5rem;
+    color: #111111;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+/* ===== 카드 레이아웃 ===== */
+.planner-featured-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    text-align: left;
+    background: transparent;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.planner-featured-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== 이미지 250x320 ===== */
+.planner-featured-img {
+    width: 250px;
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #dde4f5;
+    position: relative;
+}
+.planner-featured-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.planner-featured-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #dde4f5;
+}
+
+/* ===== 우측 정보 영역 ===== */
+.planner-featured-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 320px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* ===== 이름 ===== */
+.planner-featured-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 0;
+}
+.planner-featured-name .planner-featured-title {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #6F7278;
+}
+.planner-featured-fire {
+    font-size: 1rem;
+}
+
+/* ===== 한줄소개 - 나머지 공간 채움 ===== */
+.planner-featured-introduce {
+    font-size: 1.125rem;
+    color: #7B7B7B;
+    line-height: 1.7;
+    flex: 1;
+    margin-top: 20px;
+}
+
+/* ===== 버튼 - 하단 10px 여백 ===== */
+.planner-featured-btns {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.planner-btn-outline {
+    padding: 7px 14px;
+    border: 1px solid #183A9E;
+    color: #183A9E;
+    background: none;
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.planner-btn-solid {
+    padding: 7px 14px;
+    background: #183A9E;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* 닷 */
+.planner-featured-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 16px;
+}
+.planner-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #b0bfe0;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.planner-dot.active {
+    background: #183A9E;
+    width: 18px;
+    border-radius: 4px;
+}
+
+/* ===== 검색바 ===== */
+.planner-search-wrap {
+    padding: 20px 20px 0;
+}
+.planner-search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 24px;
+    padding: 10px 16px;
+    background: #fff;
+}
+.planner-search-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 0.9375rem;
+    font-family: 'Noto Sans KR', sans-serif;
+    color: #333;
+}
+.planner-search-form input::placeholder { color: #aaa; }
+
+/* ===== 전체 목록 ===== */
+.planner-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+}
+.planner-card {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 16px;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    background: #fff;
+}
+.planner-card-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #f0f0f0;
+}
+.planner-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.planner-card-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #e0e8f8;
+}
+.planner-card-info {
+    flex: 1;
+}
+.planner-card-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+.planner-card-dept {
+    font-size: 1.125rem;
+    color: #B1B1B1;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+.planner-card-introduce {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+.planner-card-btns {
+    display: flex;
+    gap: 8px;
+}
+.planner-btn-outline-sm {
+    padding: 5px 12px;
+    border: 1px solid #183A9E;
+    color: #183A9E;
+    background: none;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.planner-btn-solid-sm {
+    padding: 5px 12px;
+    background: #183A9E;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.planner-empty {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.875rem;
+    padding: 40px 0;
+}

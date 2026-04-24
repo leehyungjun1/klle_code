@@ -1,0 +1,440 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+
+#about-page { font-family: 'Noto Sans KR', sans-serif; }
+.about-container { max-width: 100%; padding: 0 24px; }
+
+/* ===== 히어로 ===== */
+.about-hero {
+    position: relative;
+    height: 460px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+.hero-bg {
+    position: absolute;
+    inset: 0;
+}
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 20, 60, 0.55);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 40px;
+    color: white;
+}
+.hero-sub {
+    font-size: 0.875rem;
+    opacity: 0.8;
+    margin-bottom: 12px;
+}
+.hero-title {
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+.hero-desc {
+    font-size: 0.9375rem;
+    opacity: 0.85;
+    line-height: 1.8;
+}
+
+/* ===== 소개 텍스트 ===== */
+.about-intro {
+    padding: 56px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.intro-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.intro-text p {
+    font-size: 1.3125rem;
+    color: #8F8F8F;
+    line-height: 1.9;
+}
+
+/* ===== 6단계 플로우 ===== */
+.about-flow {
+    padding: 48px 24px;
+    background: #fff;
+}
+.flow-section-head {
+    text-align: left;
+    margin-bottom: 36px;
+}
+.section-head { margin-bottom: 32px; }
+.section-sub {
+    font-size: 1.5rem;
+    color: #1a1a2e;
+    display: block;
+    margin-bottom: 2px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #183A9E;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+.section-desc {
+    font-size: 1.125rem;
+    color: #8F8F8F;
+    margin: 0;
+}
+.flow-rows-wrap {
+    position: relative;
+}
+.flow-rows-wrap::before {
+    content: none;
+}
+.flow-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-bottom: 32px;
+    position: relative;
+}
+.flow-row:first-of-type::before {
+    content: '';
+    position: absolute;
+    top: 36px;
+    left: calc(16.67% + 36px);
+    right: calc(16.67% + 36px);
+    height: 1px;
+    border-top: 1.5px solid #4a7ee6;
+    z-index: 0;
+}
+.flow-row:last-of-type::before {
+    content: '';
+    position: absolute;
+    top: 36px;
+    left: calc(16.67% + 36px);
+    right: calc(16.67% + 36px);
+    height: 1px;
+    border-top: 1.5px solid #4a7ee6;
+    z-index: 0;
+}
+.flow-item {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0 8px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.flow-icon-row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+.flow-circle {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #4a7ee6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 1;
+}
+.flow-circle--active {
+    background: #183A9E;
+    border-color: #183A9E;
+}
+.flow-title {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+    margin-top: 0;
+}
+.flow-desc {
+    font-size: 0.75rem;
+    color: #8F8F8F;
+    line-height: 1.6;
+    text-align: center;
+    white-space: pre-line;
+}
+
+/* ===== 학습자 후기 ===== */
+.about-reviews {
+    padding: 56px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.about-reviews .section-head {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.about-reviews .section-title {
+    font-size: 1.375rem;
+    color: #183A9E;
+}
+.about-reviews .section-desc {
+    font-size: 0.9375rem;
+    color: #8F8F8F;
+    text-decoration: none;
+}
+.review-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.review-card--0 {
+    margin-left: 0;
+    margin-right: 40px;
+}
+.review-card--1 {
+    margin-left: 40px;
+    margin-right: 0;
+}
+.review-card--2 {
+    margin-left: 0;
+    margin-right: 40px;
+    opacity: 0.85;
+}
+.review-card {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 16px 20px;
+}
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+.review-author {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+.review-role {
+    font-size: 0.8125rem;
+    color: #888;
+}
+.review-rating {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    margin-bottom: 8px;
+    font-size: 0.875rem;
+}
+.review-rating-num {
+    font-size: 0.8125rem;
+    color: #888;
+    margin-left: 4px;
+}
+.review-content {
+    font-size: 0.875rem;
+    color: #555;
+    line-height: 1.7;
+}
+.review-empty {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.875rem;
+    padding: 32px 0;
+}
+
+/* ===== 전문 담당자 ===== */
+.about-manager {
+    padding: 0;
+}
+.manager-inner {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+}
+.manager-img {
+    position: absolute;
+    inset: 0;
+}
+.manager-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.manager-img::after {
+    content: none;
+}
+.manager-text {
+    position: static;
+    z-index: auto;
+    text-align: left;
+    color: #1a1a2e;
+    padding: 20px 24px 0;
+}
+.manager-text h2 {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #183A9E;
+    margin-bottom: 8px;
+}
+.manager-text p {
+    font-size: 0.9375rem;
+    color: #555;
+    line-height: 1.7;
+    opacity: 1;
+}
+
+/* ===== CTA ===== */
+.about-cta {
+    padding: 56px 40px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+.cta-logo {
+    margin-bottom: 24px;
+}
+.cta-logo img {
+    height: 48px;
+    object-fit: contain;
+}
+.cta-text {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.9;
+    margin-bottom: 24px;
+}
+.cta-btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+.btn-cta {
+    flex: 1;
+    max-width: 180px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.btn-cta--white {
+    background: #fff;
+    color: #1a1a2e;
+    border: 1px solid #ddd;
+}
+.btn-cta--yellow {
+    background: #183A9E;
+    color: #fff;
+    border: none;
+}
+
+/* ===== 오시는 길 ===== */
+.about-location {
+    padding: 48px 0;
+    border-top: 1px solid #f0f0f0;
+}
+.location-head {
+    text-align: center;
+    margin-bottom: 28px;
+}
+.location-sub {
+    font-size: 0.875rem;
+    color: #183A9E;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+.location-title {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #1a1a2e;
+    margin-bottom: 12px;
+}
+.location-divider {
+    width: 40px;
+    height: 2px;
+    background: #183A9E;
+    margin: 0 auto;
+}
+.location-map {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    background: #e8e8e8;
+}
+.location-map-btn-wrap {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.location-map-btn {
+    display: inline-block;
+    padding: 10px 32px;
+    border: 1px solid #183A9E;
+    color: #183A9E;
+    border-radius: 6px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-decoration: none;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+.location-map-btn:hover {
+    background: #183A9E;
+    color: #fff;
+}
+.location-info {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.location-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.location-info li:last-child {
+    border-bottom: none;
+}
+.location-icon-wrap {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #e0e8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.location-info strong {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+.location-info p {
+    font-size: 0.875rem;
+    color: #555;
+    line-height: 1.7;
+    margin: 0;
+}

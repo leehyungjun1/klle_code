@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# API 요청은 CI4로
+RewriteCond %{REQUEST_URI} ^/api/
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+# 실제 파일/폴더가 있으면 그대로
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# assets, uploads 등 정적 파일 제외
+RewriteCond %{REQUEST_URI} !^/assets/
+RewriteCond %{REQUEST_URI} !^/uploads/
+
+# React 라우팅 - index.html로
+RewriteRule ^(?!api/)(.*)$ /index.html [L]
